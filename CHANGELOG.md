@@ -1,4 +1,7 @@
 # Changelog
+## [v0.10.0 - 2026-12-08]
+- Bump util image to v4.7.0 - support for SSH commit signing
+
 ## [v0.9.0 - 2026-11-18]
 - Bump util image to v4.6.0 - dvc 3.62.0 -> 3.67.1
 
